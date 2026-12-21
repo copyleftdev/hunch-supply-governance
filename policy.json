@@ -1,0 +1,17 @@
+[
+  [
+    [
+      "choice",
+      "eq",
+      "__review__",
+      "review"
+    ],
+    [
+      "confidence",
+      "lt",
+      0.9,
+      "review"
+    ]
+  ],
+  "keep"
+]

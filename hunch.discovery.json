@@ -1,0 +1,15 @@
+{
+  "description": "Software supply chain governance for documented security reports. Choose the governance team topic for this documented gap.",
+  "category": "security",
+  "keywords": [
+    "appsec",
+    "triage",
+    "classification",
+    "audit",
+    "sbom",
+    "supplier",
+    "provenance"
+  ],
+  "examples": 6,
+  "demo": "d3aeea88251b86ebaf031727d9578167ffbe4b14774c324f8b7daad4f3b8103c"
+}
